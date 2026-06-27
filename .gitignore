@@ -1,0 +1,19 @@
+# ============================================================
+# .gitignore — Tells Git to IGNORE (not upload) these files
+# ============================================================
+# This protects your secret keys from being shared online!
+# ============================================================
+
+# Ignore our secret keys file — VERY IMPORTANT!
+.env
+
+# Ignore Python cache files (these are auto-generated, not needed)
+__pycache__/
+*.pyc
+
+# Ignore virtual environment folder (if you create one)
+venv/
+env/
+
+# Ignore the CSV files we generate (optional)
+*.csv

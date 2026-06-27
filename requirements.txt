@@ -1,0 +1,40 @@
+# ============================================================
+# requirements.txt — List of all Python libraries we need
+# ============================================================
+# Think of this file like a shopping list.
+# When you run "pip install -r requirements.txt",
+# Python will automatically install ALL of these for you!
+# ============================================================
+
+# FastAPI — used to build the backend (the "engine" of our app)
+fastapi
+
+# Uvicorn — used to RUN the FastAPI backend (like a web server)
+uvicorn
+
+# Streamlit — used to build the frontend dashboard (the webpage you see)
+streamlit
+
+# Requests — used to make HTTP calls to the internet (to fetch news)
+requests
+
+# Pandas — used to organize data into tables (like Excel in Python)
+pandas
+
+# Plotly — used to make beautiful interactive charts
+plotly
+
+# Transformers — this is the HuggingFace library that contains FinBERT
+transformers
+
+# Torch (PyTorch) — FinBERT needs this to run (it's the "engine" for AI models)
+torch
+
+# Python-dotenv — used to read our secret API keys from the .env file
+python-dotenv
+
+# NewsAPI Python — an easy wrapper to use the NewsAPI service
+newsapi-python
+
+# httpx — used by FastAPI for making async HTTP requests
+httpx
